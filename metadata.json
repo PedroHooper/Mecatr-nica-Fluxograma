@@ -1,0 +1,6 @@
+{
+  "name": "Mecatrônica Fluxograma",
+  "description": "Sistema de gestão e visualização do fluxograma e grade horária de Engenharia Mecatrônica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
